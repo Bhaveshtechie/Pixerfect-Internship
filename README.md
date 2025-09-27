@@ -14,3 +14,14 @@ Separate Sections – Pending and Completed tasks are displayed side by side for
 Input Validation – Prevents adding empty tasks.
 Interactive UI – Buttons have hover effects, and adding/removing tasks comes with smooth transitions.
 Dark Themed UI – Clean, user-friendly interface with a modern dark color scheme.
+
+Week 2 - Blog Project (HTML5, CSS3, JavaScript, React)
+I created this project as my Week 2 assignment to practice my front-end development skills and learn how to build a simple blogging platform with persistent data. The aim was to design a fully functional blog app where users can create, view, and manage posts with a modern dark-themed UI.
+
+Features :-
+Add Blog Posts – Users can write a title and content for each blog post.
+Data Persistence – All posts are saved in the browser’s localStorage, so they remain available even after refreshing or reopening the app.
+View Posts – Blog posts are displayed dynamically in a clean, card-style layout.
+Delete Posts – Users can remove unwanted posts instantly.
+Dark Themed UI – A sleek, modern dark color scheme for better readability and aesthetics.
+Responsive Design – Works smoothly across devices with a structured layout.
