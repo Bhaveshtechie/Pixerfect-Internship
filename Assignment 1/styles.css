@@ -1,0 +1,164 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #2c2f33;
+  color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  background: #23272a;
+  color: white;
+  padding: 1rem;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #36393f;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+.add-task-container {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.add-task-container input,
+.add-task-container button {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #2c2f33;
+  color: #f1f1f1;
+}
+
+.add-task-container input:focus {
+  outline: 2px solid #7289da;
+}
+
+.add-task-container button {
+  background: #5865f2;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-task-container button:hover {
+  background: #4752c4;
+}
+
+#progress-container {
+  margin: 1rem 0;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #555;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0.3rem 0;
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #43b581;
+  transition: width 0.4s ease;
+}
+
+.tasks-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+ul {
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  background: #2f3136;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+ul h2 {
+  margin-top: 0;
+  color: #f9f9f9;
+  border-bottom: 1px solid #444;
+  padding-bottom: 0.5rem;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #3a3d42;
+  margin: 0.4rem 0;
+  padding: 0.6rem;
+  border-radius: 6px;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.delete-button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.delete-button:hover {
+  background: #c0392b;
+}
+
+.fade-out {
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.actions {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+#clear-completed {
+  padding: 0.6rem 1rem;
+  background: #f39c12;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#clear-completed:hover {
+  background: #d68910;
+}
+
+footer {
+  margin-top: auto;
+  background-color: #23272a;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  color: #aaa;
+}
+
+footer strong {
+  color: #f0f0f0;
+}

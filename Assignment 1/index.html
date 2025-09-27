@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Todo List</title>
+    <link href="./styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <h1>Todo List</h1>
+    </header>
+    <main>
+      <div class="add-task-container">
+        <input
+          type="text"
+          placeholder="Task name"
+          id="task-input"
+          name="task-input"
+        />
+        <input type="date" id="task-deadline" name="task-deadline" />
+        <button id="add-button" name="add-button">Add Task</button>
+      </div>
+
+      <div id="progress-container">
+        <p id="progress-text"></p>
+        <div class="progress-bar">
+          <div id="progress-fill"></div>
+        </div>
+        <p id="today-tasks"></p>
+      </div>
+
+      <div class="tasks-container">
+        <ul class="pending-tasks" id="pending-tasks">
+          <h2>Pending Tasks</h2>
+        </ul>
+        <ul class="completed-tasks" id="completed-tasks">
+          <h2>Completed Tasks</h2>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <button id="clear-completed">Clear All Completed</button>
+      </div>
+    </main>
+    <footer>
+      <p>Created by <strong>Bhavesh Tank</strong></p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
