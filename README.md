@@ -25,3 +25,15 @@ View Posts – Blog posts are displayed dynamically in a clean, card-style layou
 Delete Posts – Users can remove unwanted posts instantly.
 Dark Themed UI – A sleek, modern dark color scheme for better readability and aesthetics.
 Responsive Design – Works smoothly across devices with a structured layout.
+
+Week 3 - Blog API Project (Node.js, Express.js, MongoDB, Postman)
+I created this project as my Week 3 assignment to practice back-end development skills and learn how to build a RESTful API for a blogging platform. The goal was to design a server-side application where blog data is stored in a MongoDB database and tested using Postman for API interactions.
+
+Features :-
+Create Blog Posts – Add new blog posts with title and content, stored securely in MongoDB.
+Read Blog Posts – Fetch all blog posts or retrieve a single post by its unique ID.
+Update Blog Posts – Edit existing posts by sending update requests through the API.
+Delete Blog Posts – Remove blog posts permanently from the database.
+MongoDB Integration – Persistent data storage using a real database instead of localStorage.
+RESTful API Design – Cleanly structured routes for CRUD operations (/posts endpoint).
+Postman Testing – All API endpoints tested and verified with Postman before integration with frontend.

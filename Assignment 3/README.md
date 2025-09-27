@@ -37,7 +37,7 @@ Assignment 3/
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/your-username/blog-api.git
+git clone https://github.com/Bhaveshtechie/Pixerfect-Internship.git
 cd "Assignment 3"
 ```
 
