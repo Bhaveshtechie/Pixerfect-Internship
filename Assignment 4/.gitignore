@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+build/
+.vscode/
+.DS_Store
+Assignment 4/frontend/node_modules
+Assignment 4/backend/node_modules
