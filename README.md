@@ -37,3 +37,24 @@ Delete Blog Posts – Remove blog posts permanently from the database.
 MongoDB Integration – Persistent data storage using a real database instead of localStorage.
 RESTful API Design – Cleanly structured routes for CRUD operations (/posts endpoint).
 Postman Testing – All API endpoints tested and verified with Postman before integration with frontend.
+
+Week 4 - Full-Stack Blog Project (React + Node.js + MongoDB)
+I created this project as my Week 4 assignment to combine front-end and back-end development into a full-stack application.
+The goal was to integrate the React frontend (from Week 2) with the Node.js API (from Week 3) to build a fully functional blogging platform with persistent storage, CRUD operations, and real-time API interaction.
+
+Features :-
+Frontend Integration – React app now fetches, creates, updates, and deletes posts directly through the backend API instead of using localStorage.
+
+Full CRUD Support – Users can create, read, update, and delete posts with seamless UI interaction.
+
+Dark Themed UI – Maintains the modern dark theme for readability and user experience.
+
+Backend Integration – Node.js + Express API handles all database operations with MongoDB.
+
+User Linking – Posts are linked to user accounts (author) for accurate attribution.
+
+Postman Tested – Backend API tested thoroughly before connecting with frontend.
+
+Responsive and Interactive – Real-time updates reflected in the UI, pagination and optional tag filtering supported in the API.
+
+Optional Enhancements – Authentication, pagination, tags, comments, and user profiles can be added for extended functionality.
